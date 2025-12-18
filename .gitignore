@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+*.s3db
+credenciales/
+rostros/
+*.exe
